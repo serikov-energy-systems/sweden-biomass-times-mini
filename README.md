@@ -1,6 +1,6 @@
 # sweden-biomass-times-mini
 
-A self-directed exercise to learn the TIMES model architecture before a PhD in this field. It is a small linear optimisation model of the Swedish energy system in GAMS whose sets, parameters and equations follow TIMES naming. It is **not TIMES** and does not use the TIMES source code. **All data are illustrative**, so the results are relative insights only; every number has a source and a verification status in [`data/sources.csv`](data/sources.csv).
+A small linear optimisation model of the Swedish energy system in GAMS. Sets, parameters and equations follow TIMES naming. It is **not TIMES** and does not use the TIMES source code. **All data are illustrative**, so the results are relative insights only; every number has a source and a verification status in [`data/sources.csv`](data/sources.csv).
 
 ## Question
 
